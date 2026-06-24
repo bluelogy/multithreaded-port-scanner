@@ -1,0 +1,4 @@
+# No external dependencies required.
+# This project uses only the Python standard library:
+#   socket, threading, time, argparse, typing
+# Python 3.7+ is required.
